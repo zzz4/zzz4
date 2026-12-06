@@ -1,0 +1,227 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="429" class="">
+    <defs>
+        <style/>
+    </defs>
+    <style>@keyframes animation-gauge{0%{stroke-dasharray:0 329}}@keyframes animation-rainbow{0%,to{color:#7f00ff;fill:#7f00ff}14%{color:#a933ff;fill:#a933ff}29%{color:#007fff;fill:#007fff}43%{color:#00ff7f;fill:#00ff7f}57%{color:#ff0;fill:#ff0}71%{color:#ff7f00;fill:#ff7f00}86%{color:red;fill:red}}svg{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;font-size:14px;color:#777}h1,h2,h3{margin:8px 0 2px;padding:0;color:#0366d6}h1{font-size:20px;font-weight:700}h2,h3{font-weight:400}h1 svg,h2 svg,h3 svg{fill:currentColor}h2{font-size:16px}h3{font-size:14px}section&gt;.field{margin-left:5px;margin-right:5px}.field{display:flex;align-items:center;margin-bottom:2px;white-space:nowrap}.field svg{margin:0 8px;fill:#959da5;flex-shrink:0}.row{display:flex;flex-wrap:wrap}.row section{flex:1 1 0}.column,footer{display:flex;flex-direction:column}.column{align-items:center}.center{justify-content:center}.horizontal-wrap{flex-wrap:wrap}#metrics-end,.fill-width{width:100%}.avatar{border-radius:50%;margin:0 6px}.calendar.field{margin:4px 0 4px 7px}.calendar .day{outline:1px solid rgba(27,31,35,.04);outline-offset:-1px}footer{margin-top:8px;font-size:10px;font-style:italic;color:#666;text-align:right;justify-content:flex-end;padding:0 4px}svg.calendar{margin-left:13px;margin-top:4px}:root{--color-calendar-graph-day-bg:#ebedf0;--color-calendar-graph-day-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L1-bg:#9be9a8;--color-calendar-graph-day-L2-bg:#40c463;--color-calendar-graph-day-L3-bg:#30a14e;--color-calendar-graph-day-L4-bg:#216e39;--color-calendar-halloween-graph-day-L1-bg:#ffee4a;--color-calendar-halloween-graph-day-L2-bg:#ffc501;--color-calendar-halloween-graph-day-L3-bg:#fe9600;--color-calendar-halloween-graph-day-L4-bg:#03001c;--color-calendar-winter-graph-day-L1-bg:#0a3069;--color-calendar-winter-graph-day-L2-bg:#0969da;--color-calendar-winter-graph-day-L3-bg:#54aeff;--color-calendar-winter-graph-day-L4-bg:#b6e3ff;--color-calendar-graph-day-L4-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L3-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L2-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L1-border:rgba(27,31,35,0.06)}</style>
+    <style/>
+    <foreignObject x="0" y="0" width="100%" height="100%">
+        <div xmlns="http://www.w3.org/1999/xhtml" xmlns:xlink="http://www.w3.org/1999/xlink" class="items-wrapper">
+            <section>
+                <h1 class="field">
+                    <img class="avatar" src="data:image/png;base64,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" width="20" height="20" />
+                    <span>zzz</span>
+                </h1>
+                <div class="row">
+                    <section>
+                        <div class="field ">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                <path fill-rule="evenodd" d="M1.5 8a6.5 6.5 0 1113 0 6.5 6.5 0 01-13 0zM8 0a8 8 0 100 16A8 8 0 008 0zm.5 4.75a.75.75 0 00-1.5 0v3.5a.75.75 0 00.471.696l2.5 1a.75.75 0 00.557-1.392L8.5 7.742V4.75z"/>
+                            </svg>
+                            Joined GitHub 2 months ago
+                        </div>
+                        <div class="field">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                <path fill-rule="evenodd" d="M5.5 3.5a2 2 0 100 4 2 2 0 000-4zM2 5.5a3.5 3.5 0 115.898 2.549 5.507 5.507 0 013.034 4.084.75.75 0 11-1.482.235 4.001 4.001 0 00-7.9 0 .75.75 0 01-1.482-.236A5.507 5.507 0 013.102 8.05 3.49 3.49 0 012 5.5zM11 4a.75.75 0 100 1.5 1.5 1.5 0 01.666 2.844.75.75 0 00-.416.672v.352a.75.75 0 00.574.73c1.2.289 2.162 1.2 2.522 2.372a.75.75 0 101.434-.44 5.01 5.01 0 00-2.56-3.012A3 3 0 0011 4z"/>
+                            </svg>
+                            Followed by 1 user
+                        </div>
+                    </section>
+                    <section>
+                        <div class="field calendar">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 11" width="210" height="16">
+                                <g>
+                                    <rect class="day" x="0" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="15" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="30" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="45" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="60" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="75" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="90" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="105" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="120" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="135" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="150" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="165" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="180" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="195" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
+                                </g>
+                            </svg>
+                        </div>
+                        <div class="field">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                <path fill-rule="evenodd" d="M1 2.5A2.5 2.5 0 013.5 0h8.75a.75.75 0 01.75.75v3.5a.75.75 0 01-1.5 0V1.5h-8a1 1 0 00-1 1v6.708A2.492 2.492 0 013.5 9h3.25a.75.75 0 010 1.5H3.5a1 1 0 100 2h5.75a.75.75 0 010 1.5H3.5A2.5 2.5 0 011 11.5v-9zm13.23 7.79a.75.75 0 001.06-1.06l-2.505-2.505a.75.75 0 00-1.06 0L9.22 9.229a.75.75 0 001.06 1.061l1.225-1.224v6.184a.75.75 0 001.5 0V9.066l1.224 1.224z"/>
+                            </svg>
+                            Contributed to 7 repositories
+                        </div>
+                    </section>
+                </div>
+            </section>
+            <section class="largeable largeable-inline-flex">
+                <div class="row">
+                    <section>
+                        <h2 class="field">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                <path fill-rule="evenodd" d="M1.5 1.75a.75.75 0 00-1.5 0v12.5c0 .414.336.75.75.75h14.5a.75.75 0 000-1.5H1.5V1.75zm14.28 2.53a.75.75 0 00-1.06-1.06L10 7.94 7.53 5.47a.75.75 0 00-1.06 0L3.22 8.72a.75.75 0 001.06 1.06L7 7.06l2.47 2.47a.75.75 0 001.06 0l5.25-5.25z"/>
+                            </svg>
+                            Activity
+                        </h2>
+                        <div class="field">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                <path fill-rule="evenodd" d="M10.5 7.75a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0zm1.43.75a4.002 4.002 0 01-7.86 0H.75a.75.75 0 110-1.5h3.32a4.001 4.001 0 017.86 0h3.32a.75.75 0 110 1.5h-3.32z"/>
+                            </svg>
+                            62 Commits
+                        </div>
+                        <div class="field">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                <path fill-rule="evenodd" d="M2.5 1.75a.25.25 0 01.25-.25h8.5a.25.25 0 01.25.25v7.736a.75.75 0 101.5 0V1.75A1.75 1.75 0 0011.25 0h-8.5A1.75 1.75 0 001 1.75v11.5c0 .966.784 1.75 1.75 1.75h3.17a.75.75 0 000-1.5H2.75a.25.25 0 01-.25-.25V1.75zM4.75 4a.75.75 0 000 1.5h4.5a.75.75 0 000-1.5h-4.5zM4 7.75A.75.75 0 014.75 7h2a.75.75 0 010 1.5h-2A.75.75 0 014 7.75zm11.774 3.537a.75.75 0 00-1.048-1.074L10.7 14.145 9.281 12.72a.75.75 0 00-1.062 1.058l1.943 1.95a.75.75 0 001.055.008l4.557-4.45z"/>
+                            </svg>
+                            0 Pull requests reviewed
+                        </div>
+                        <div class="field">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                <path fill-rule="evenodd" d="M7.177 3.073L9.573.677A.25.25 0 0110 .854v4.792a.25.25 0 01-.427.177L7.177 3.427a.25.25 0 010-.354zM3.75 2.5a.75.75 0 100 1.5.75.75 0 000-1.5zm-2.25.75a2.25 2.25 0 113 2.122v5.256a2.251 2.251 0 11-1.5 0V5.372A2.25 2.25 0 011.5 3.25zM11 2.5h-1V4h1a1 1 0 011 1v5.628a2.251 2.251 0 101.5 0V5A2.5 2.5 0 0011 2.5zm1 10.25a.75.75 0 111.5 0 .75.75 0 01-1.5 0zM3.75 12a.75.75 0 100 1.5.75.75 0 000-1.5z"/>
+                            </svg>
+                            0 Pull requests opened
+                        </div>
+                        <div class="field">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                <path d="M8 9.5a1.5 1.5 0 100-3 1.5 1.5 0 000 3z"/>
+                                <path fill-rule="evenodd" d="M8 0a8 8 0 100 16A8 8 0 008 0zM1.5 8a6.5 6.5 0 1113 0 6.5 6.5 0 01-13 0z"/>
+                            </svg>
+                            0 Issues opened
+                        </div>
+                        <div class="field">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                <path fill-rule="evenodd" d="M2.75 2.5a.25.25 0 00-.25.25v7.5c0 .138.112.25.25.25h2a.75.75 0 01.75.75v2.19l2.72-2.72a.75.75 0 01.53-.22h4.5a.25.25 0 00.25-.25v-7.5a.25.25 0 00-.25-.25H2.75zM1 2.75C1 1.784 1.784 1 2.75 1h10.5c.966 0 1.75.784 1.75 1.75v7.5A1.75 1.75 0 0113.25 12H9.06l-2.573 2.573A1.457 1.457 0 014 13.543V12H2.75A1.75 1.75 0 011 10.25v-7.5z"/>
+                            </svg>
+                            0 issue comments
+                        </div>
+                    </section>
+                    <section>
+                        <h2 class="field">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                <path fill-rule="evenodd" d="M1.326 1.973a1.2 1.2 0 011.49-.832c.387.112.977.307 1.575.602.586.291 1.243.71 1.7 1.296.022.027.042.056.061.084A13.22 13.22 0 018 3c.67 0 1.289.037 1.861.108l.051-.07c.457-.586 1.114-1.004 1.7-1.295a9.654 9.654 0 011.576-.602 1.2 1.2 0 011.49.832c.14.493.356 1.347.479 2.29.079.604.123 1.28.07 1.936.541.977.773 2.11.773 3.301C16 13 14.5 15 8 15s-8-2-8-5.5c0-1.034.238-2.128.795-3.117-.08-.712-.034-1.46.052-2.12.122-.943.34-1.797.479-2.29zM8 13.065c6 0 6.5-2 6-4.27C13.363 5.905 11.25 5 8 5s-5.363.904-6 3.796c-.5 2.27 0 4.27 6 4.27z"/>
+                                <path d="M4 8a1 1 0 012 0v1a1 1 0 01-2 0V8zm2.078 2.492c-.083-.264.146-.492.422-.492h3c.276 0 .505.228.422.492C9.67 11.304 8.834 12 8 12c-.834 0-1.669-.696-1.922-1.508zM10 8a1 1 0 112 0v1a1 1 0 11-2 0V8z"/>
+                            </svg>
+                            Community stats
+                        </h2>
+                        <div class="field">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                <path fill-rule="evenodd" d="M1.5 14.25c0 .138.112.25.25.25H4v-1.25a.75.75 0 01.75-.75h2.5a.75.75 0 01.75.75v1.25h2.25a.25.25 0 00.25-.25V1.75a.25.25 0 00-.25-.25h-8.5a.25.25 0 00-.25.25v12.5zM1.75 16A1.75 1.75 0 010 14.25V1.75C0 .784.784 0 1.75 0h8.5C11.216 0 12 .784 12 1.75v12.5c0 .085-.006.168-.018.25h2.268a.25.25 0 00.25-.25V8.285a.25.25 0 00-.111-.208l-1.055-.703a.75.75 0 11.832-1.248l1.055.703c.487.325.779.871.779 1.456v5.965A1.75 1.75 0 0114.25 16h-3.5a.75.75 0 01-.197-.026c-.099.017-.2.026-.303.026h-3a.75.75 0 01-.75-.75V14h-1v1.25a.75.75 0 01-.75.75h-3zM3 3.75A.75.75 0 013.75 3h.5a.75.75 0 010 1.5h-.5A.75.75 0 013 3.75zM3.75 6a.75.75 0 000 1.5h.5a.75.75 0 000-1.5h-.5zM3 9.75A.75.75 0 013.75 9h.5a.75.75 0 010 1.5h-.5A.75.75 0 013 9.75zM7.75 9a.75.75 0 000 1.5h.5a.75.75 0 000-1.5h-.5zM7 6.75A.75.75 0 017.75 6h.5a.75.75 0 010 1.5h-.5A.75.75 0 017 6.75zM7.75 3a.75.75 0 000 1.5h.5a.75.75 0 000-1.5h-.5z"/>
+                            </svg>
+                            Member of 0 organizations
+                        </div>
+                        <div class="field">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                <path fill-rule="evenodd" d="M5.5 3.5a2 2 0 100 4 2 2 0 000-4zM2 5.5a3.5 3.5 0 115.898 2.549 5.507 5.507 0 013.034 4.084.75.75 0 11-1.482.235 4.001 4.001 0 00-7.9 0 .75.75 0 01-1.482-.236A5.507 5.507 0 013.102 8.05 3.49 3.49 0 012 5.5zM11 4a.75.75 0 100 1.5 1.5 1.5 0 01.666 2.844.75.75 0 00-.416.672v.352a.75.75 0 00.574.73c1.2.289 2.162 1.2 2.522 2.372a.75.75 0 101.434-.44 5.01 5.01 0 00-2.56-3.012A3 3 0 0011 4z"/>
+                            </svg>
+                            Following 1 user
+                        </div>
+                        <div class="field">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                <path fill-rule="evenodd" d="M4.25 2.5c-1.336 0-2.75 1.164-2.75 3 0 2.15 1.58 4.144 3.365 5.682A20.565 20.565 0 008 13.393a20.561 20.561 0 003.135-2.211C12.92 9.644 14.5 7.65 14.5 5.5c0-1.836-1.414-3-2.75-3-1.373 0-2.609.986-3.029 2.456a.75.75 0 01-1.442 0C6.859 3.486 5.623 2.5 4.25 2.5zM8 14.25l-.345.666-.002-.001-.006-.003-.018-.01a7.643 7.643 0 01-.31-.17 22.075 22.075 0 01-3.434-2.414C2.045 10.731 0 8.35 0 5.5 0 2.836 2.086 1 4.25 1 5.797 1 7.153 1.802 8 3.02 8.847 1.802 10.203 1 11.75 1 13.914 1 16 2.836 16 5.5c0 2.85-2.045 5.231-3.885 6.818a22.08 22.08 0 01-3.744 2.584l-.018.01-.006.003h-.002L8 14.25zm0 0l.345.666a.752.752 0 01-.69 0L8 14.25z"/>
+                            </svg>
+                            Sponsoring 0 repositories
+                        </div>
+                        <div class="field">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                <path fill-rule="evenodd" d="M8 .25a.75.75 0 01.673.418l1.882 3.815 4.21.612a.75.75 0 01.416 1.279l-3.046 2.97.719 4.192a.75.75 0 01-1.088.791L8 12.347l-3.766 1.98a.75.75 0 01-1.088-.79l.72-4.194L.818 6.374a.75.75 0 01.416-1.28l4.21-.611L7.327.668A.75.75 0 018 .25zm0 2.445L6.615 5.5a.75.75 0 01-.564.41l-3.097.45 2.24 2.184a.75.75 0 01.216.664l-.528 3.084 2.769-1.456a.75.75 0 01.698 0l2.77 1.456-.53-3.084a.75.75 0 01.216-.664l2.24-2.183-3.096-.45a.75.75 0 01-.564-.41L8 2.694v.001z"/>
+                            </svg>
+                            Starred 21 repositories
+                        </div>
+                        <div class="field">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                <path fill-rule="evenodd" d="M1.679 7.932c.412-.621 1.242-1.75 2.366-2.717C5.175 4.242 6.527 3.5 8 3.5c1.473 0 2.824.742 3.955 1.715 1.124.967 1.954 2.096 2.366 2.717a.119.119 0 010 .136c-.412.621-1.242 1.75-2.366 2.717C10.825 11.758 9.473 12.5 8 12.5c-1.473 0-2.824-.742-3.955-1.715C2.92 9.818 2.09 8.69 1.679 8.068a.119.119 0 010-.136zM8 2c-1.981 0-3.67.992-4.933 2.078C1.797 5.169.88 6.423.43 7.1a1.619 1.619 0 000 1.798c.45.678 1.367 1.932 2.637 3.024C4.329 13.008 6.019 14 8 14c1.981 0 3.67-.992 4.933-2.078 1.27-1.091 2.187-2.345 2.637-3.023a1.619 1.619 0 000-1.798c-.45-.678-1.367-1.932-2.637-3.023C11.671 2.992 9.981 2 8 2zm0 8a2 2 0 100-4 2 2 0 000 4z"/>
+                            </svg>
+                            Watching 0 repositories
+                        </div>
+                    </section>
+                </div>
+            </section>
+            <section class="largeable largeable-inline-flex">
+                <div class="row">
+                    <section>
+                        <h2 class="field">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                <path fill-rule="evenodd" d="M2 2.5A2.5 2.5 0 014.5 0h8.75a.75.75 0 01.75.75v12.5a.75.75 0 01-.75.75h-2.5a.75.75 0 110-1.5h1.75v-2h-8a1 1 0 00-.714 1.7.75.75 0 01-1.072 1.05A2.495 2.495 0 012 11.5v-9zm10.5-1V9h-8c-.356 0-.694.074-1 .208V2.5a1 1 0 011-1h8zM5 12.25v3.25a.25.25 0 00.4.2l1.45-1.087a.25.25 0 01.3 0L8.6 15.7a.25.25 0 00.4-.2v-3.25a.25.25 0 00-.25-.25h-3.5a.25.25 0 00-.25.25z"/>
+                            </svg>
+                            1 Repository
+                        </h2>
+                        <div class="row">
+                            <section>
+                                <div class="field">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                        <path fill-rule="evenodd" d="M8.75.75a.75.75 0 00-1.5 0V2h-.984c-.305 0-.604.08-.869.23l-1.288.737A.25.25 0 013.984 3H1.75a.75.75 0 000 1.5h.428L.066 9.192a.75.75 0 00.154.838l.53-.53-.53.53v.001l.002.002.002.002.006.006.016.015.045.04a3.514 3.514 0 00.686.45A4.492 4.492 0 003 11c.88 0 1.556-.22 2.023-.454a3.515 3.515 0 00.686-.45l.045-.04.016-.015.006-.006.002-.002.001-.002L5.25 9.5l.53.53a.75.75 0 00.154-.838L3.822 4.5h.162c.305 0 .604-.08.869-.23l1.289-.737a.25.25 0 01.124-.033h.984V13h-2.5a.75.75 0 000 1.5h6.5a.75.75 0 000-1.5h-2.5V3.5h.984a.25.25 0 01.124.033l1.29.736c.264.152.563.231.868.231h.162l-2.112 4.692a.75.75 0 00.154.838l.53-.53-.53.53v.001l.002.002.002.002.006.006.016.015.045.04a3.517 3.517 0 00.686.45A4.492 4.492 0 0013 11c.88 0 1.556-.22 2.023-.454a3.512 3.512 0 00.686-.45l.045-.04.01-.01.006-.005.006-.006.002-.002.001-.002-.529-.531.53.53a.75.75 0 00.154-.838L13.823 4.5h.427a.75.75 0 000-1.5h-2.234a.25.25 0 01-.124-.033l-1.29-.736A1.75 1.75 0 009.735 2H8.75V.75zM1.695 9.227c.285.135.718.273 1.305.273s1.02-.138 1.305-.273L3 6.327l-1.305 2.9zm10 0c.285.135.718.273 1.305.273s1.02-.138 1.305-.273L13 6.327l-1.305 2.9z"/>
+                                    </svg>
+                                    No license preference
+                                </div>
+                                <div class="field">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                        <path fill-rule="evenodd" d="M2.5 7.775V2.75a.25.25 0 01.25-.25h5.025a.25.25 0 01.177.073l6.25 6.25a.25.25 0 010 .354l-5.025 5.025a.25.25 0 01-.354 0l-6.25-6.25a.25.25 0 01-.073-.177zm-1.5 0V2.75C1 1.784 1.784 1 2.75 1h5.025c.464 0 .91.184 1.238.513l6.25 6.25a1.75 1.75 0 010 2.474l-5.026 5.026a1.75 1.75 0 01-2.474 0l-6.25-6.25A1.75 1.75 0 011 7.775zM6 5a1 1 0 100 2 1 1 0 000-2z"/>
+                                    </svg>
+                                    0 Releases
+                                </div>
+                                <div class="field">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                        <path fill-rule="evenodd" d="M8.878.392a1.75 1.75 0 00-1.756 0l-5.25 3.045A1.75 1.75 0 001 4.951v6.098c0 .624.332 1.2.872 1.514l5.25 3.045a1.75 1.75 0 001.756 0l5.25-3.045c.54-.313.872-.89.872-1.514V4.951c0-.624-.332-1.2-.872-1.514L8.878.392zM7.875 1.69a.25.25 0 01.25 0l4.63 2.685L8 7.133 3.245 4.375l4.63-2.685zM2.5 5.677v5.372c0 .09.047.171.125.216l4.625 2.683V8.432L2.5 5.677zm6.25 8.271l4.625-2.683a.25.25 0 00.125-.216V5.677L8.75 8.432v5.516z"/>
+                                    </svg>
+                                    0 Packages
+                                </div>
+                                <div class="field">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                        <path xmlns="http://www.w3.org/2000/svg" fill-rule="evenodd" d="M2.5 3.5c0-.133.058-.318.282-.55.227-.237.592-.484 1.1-.708C4.899 1.795 6.354 1.5 8 1.5c1.647 0 3.102.295 4.117.742.51.224.874.47 1.101.707.224.233.282.418.282.551 0 .133-.058.318-.282.55-.227.237-.592.484-1.1.708C11.101 5.205 9.646 5.5 8 5.5c-1.647 0-3.102-.295-4.117-.742-.51-.224-.874-.47-1.101-.707-.224-.233-.282-.418-.282-.551zM1 3.5c0-.626.292-1.165.7-1.59.406-.422.956-.767 1.579-1.041C4.525.32 6.195 0 8 0c1.805 0 3.475.32 4.722.869.622.274 1.172.62 1.578 1.04.408.426.7.965.7 1.591v9c0 .626-.292 1.165-.7 1.59-.406.422-.956.767-1.579 1.041C11.476 15.68 9.806 16 8 16c-1.805 0-3.475-.32-4.721-.869-.623-.274-1.173-.62-1.579-1.04-.408-.426-.7-.965-.7-1.591v-9zM2.5 8V5.724c.241.15.503.286.779.407C4.525 6.68 6.195 7 8 7c1.805 0 3.475-.32 4.722-.869.275-.121.537-.257.778-.407V8c0 .133-.058.318-.282.55-.227.237-.592.484-1.1.708C11.101 9.705 9.646 10 8 10c-1.647 0-3.102-.295-4.117-.742-.51-.224-.874-.47-1.101-.707C2.558 8.318 2.5 8.133 2.5 8zm0 2.225V12.5c0 .133.058.318.282.55.227.237.592.484 1.1.708 1.016.447 2.471.742 4.118.742 1.647 0 3.102-.295 4.117-.742.51-.224.874-.47 1.101-.707.224-.233.282-.418.282-.551v-2.275c-.241.15-.503.285-.778.406-1.247.549-2.917.869-4.722.869-1.805 0-3.475-.32-4.721-.869a6.236 6.236 0 01-.779-.406z"/>
+                                    </svg>
+                                    0 byte used
+                                </div>
+                            </section>
+                            <section>
+                                <div class="field">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                        <path fill-rule="evenodd" d="M4.25 2.5c-1.336 0-2.75 1.164-2.75 3 0 2.15 1.58 4.144 3.365 5.682A20.565 20.565 0 008 13.393a20.561 20.561 0 003.135-2.211C12.92 9.644 14.5 7.65 14.5 5.5c0-1.836-1.414-3-2.75-3-1.373 0-2.609.986-3.029 2.456a.75.75 0 01-1.442 0C6.859 3.486 5.623 2.5 4.25 2.5zM8 14.25l-.345.666-.002-.001-.006-.003-.018-.01a7.643 7.643 0 01-.31-.17 22.075 22.075 0 01-3.434-2.414C2.045 10.731 0 8.35 0 5.5 0 2.836 2.086 1 4.25 1 5.797 1 7.153 1.802 8 3.02 8.847 1.802 10.203 1 11.75 1 13.914 1 16 2.836 16 5.5c0 2.85-2.045 5.231-3.885 6.818a22.08 22.08 0 01-3.744 2.584l-.018.01-.006.003h-.002L8 14.25zm0 0l.345.666a.752.752 0 01-.69 0L8 14.25z"/>
+                                    </svg>
+                                    0 Sponsors
+                                </div>
+                                <div class="field">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                        <path fill-rule="evenodd" d="M8 .25a.75.75 0 01.673.418l1.882 3.815 4.21.612a.75.75 0 01.416 1.279l-3.046 2.97.719 4.192a.75.75 0 01-1.088.791L8 12.347l-3.766 1.98a.75.75 0 01-1.088-.79l.72-4.194L.818 6.374a.75.75 0 01.416-1.28l4.21-.611L7.327.668A.75.75 0 018 .25zm0 2.445L6.615 5.5a.75.75 0 01-.564.41l-3.097.45 2.24 2.184a.75.75 0 01.216.664l-.528 3.084 2.769-1.456a.75.75 0 01.698 0l2.77 1.456-.53-3.084a.75.75 0 01.216-.664l2.24-2.183-3.096-.45a.75.75 0 01-.564-.41L8 2.694v.001z"/>
+                                    </svg>
+                                    0 Stargazers
+                                </div>
+                                <div class="field">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                        <path fill-rule="evenodd" d="M5 3.25a.75.75 0 11-1.5 0 .75.75 0 011.5 0zm0 2.122a2.25 2.25 0 10-1.5 0v.878A2.25 2.25 0 005.75 8.5h1.5v2.128a2.251 2.251 0 101.5 0V8.5h1.5a2.25 2.25 0 002.25-2.25v-.878a2.25 2.25 0 10-1.5 0v.878a.75.75 0 01-.75.75h-4.5A.75.75 0 015 6.25v-.878zm3.75 7.378a.75.75 0 11-1.5 0 .75.75 0 011.5 0zm3-8.75a.75.75 0 100-1.5.75.75 0 000 1.5z"/>
+                                    </svg>
+                                    0 Forkers
+                                </div>
+                                <div class="field">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                        <path fill-rule="evenodd" d="M1.679 7.932c.412-.621 1.242-1.75 2.366-2.717C5.175 4.242 6.527 3.5 8 3.5c1.473 0 2.824.742 3.955 1.715 1.124.967 1.954 2.096 2.366 2.717a.119.119 0 010 .136c-.412.621-1.242 1.75-2.366 2.717C10.825 11.758 9.473 12.5 8 12.5c-1.473 0-2.824-.742-3.955-1.715C2.92 9.818 2.09 8.69 1.679 8.068a.119.119 0 010-.136zM8 2c-1.981 0-3.67.992-4.933 2.078C1.797 5.169.88 6.423.43 7.1a1.619 1.619 0 000 1.798c.45.678 1.367 1.932 2.637 3.024C4.329 13.008 6.019 14 8 14c1.981 0 3.67-.992 4.933-2.078 1.27-1.091 2.187-2.345 2.637-3.023a1.619 1.619 0 000-1.798c-.45-.678-1.367-1.932-2.637-3.023C11.671 2.992 9.981 2 8 2zm0 8a2 2 0 100-4 2 2 0 000 4z"/>
+                                    </svg>
+                                    0 Watchers
+                                </div>
+                            </section>
+                        </div>
+                    </section>
+                </div>
+            </section>
+            <section>
+                <h2 class="field">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                        <path fill-rule="evenodd" d="M1.5 2.75a.25.25 0 01.25-.25h12.5a.25.25 0 01.25.25v8.5a.25.25 0 01-.25.25h-6.5a.75.75 0 00-.53.22L4.5 14.44v-2.19a.75.75 0 00-.75-.75h-2a.25.25 0 01-.25-.25v-8.5zM1.75 1A1.75 1.75 0 000 2.75v8.5C0 12.216.784 13 1.75 13H3v1.543a1.457 1.457 0 002.487 1.03L8.061 13h6.189A1.75 1.75 0 0016 11.25v-8.5A1.75 1.75 0 0014.25 1H1.75zm5.03 3.47a.75.75 0 010 1.06L5.31 7l1.47 1.47a.75.75 0 01-1.06 1.06l-2-2a.75.75 0 010-1.06l2-2a.75.75 0 011.06 0zm2.44 0a.75.75 0 000 1.06L10.69 7 9.22 8.47a.75.75 0 001.06 1.06l2-2a.75.75 0 000-1.06l-2-2a.75.75 0 00-1.06 0z"/>
+                    </svg>
+                    3 Languages
+                </h2>
+            </section>
+            <section class="column">
+                <h3 class="field">Most used languages</h3>
+                <div class="field center horizontal-wrap fill-width">
+                </div>
+            </section>
+            <footer>
+                <span>These metrics include private contributions</span>
+                <span>Last updated 6 Dec 2026, 15:56:10 (timezone Europe/Paris) with lowlighter/metrics@3.34.0-beta</span>
+            </footer>
+        </div>
+        <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
+    </foreignObject>
+</svg>
