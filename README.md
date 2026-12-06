@@ -1,5 +1,5 @@
 <div align="center">
 
-![Metrics](https://raw.githubusercontent.com/zzz4/zzz4/main/github-metrics.svg)
+![Metrics](https://raw.githubusercontent.com/zzz4/zzz4/main/github-metrics.svg?v=2)
 
 </div>
