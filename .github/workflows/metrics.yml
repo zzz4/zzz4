@@ -19,6 +19,7 @@ jobs:
           template: classic
           base: header, activity, community, repositories, metadata
           config_timezone: Europe/Paris
-          repositories_visibility: all
+          repositories_affiliations: owner, collaborator, organization_member
           plugin_languages: yes
           plugin_languages_sections: most-used
+          plugin_languages_indepth: yes
