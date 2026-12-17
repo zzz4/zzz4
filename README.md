@@ -1,5 +1,1 @@
-<div align="center">
-
-![Metrics](https://raw.githubusercontent.com/zzz4/zzz4/main/github-metrics.svg)
-
-</div>
+![Statistiques GitHub du profil zzz4](./github-metrics.svg)
